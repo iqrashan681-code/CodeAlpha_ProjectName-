@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Music/music"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Internship 2025 batch"
+	}
+}
